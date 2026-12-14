@@ -70,3 +70,4 @@
 - Entrada 76: revisión de documentación.
 - Entrada 77: revisión de documentación.
 - Entrada 78: revisión de documentación.
+- Entrada 79: revisión de documentación.
