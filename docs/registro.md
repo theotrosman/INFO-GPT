@@ -8,3 +8,4 @@
 - Entrada 14: revisión de documentación.
 - Entrada 15: revisión de documentación.
 - Entrada 16: revisión de documentación.
+- Entrada 17: revisión de documentación.
