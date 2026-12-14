@@ -106,3 +106,4 @@
 - Entrada 112: revisión de documentación.
 - Entrada 113: revisión de documentación.
 - Entrada 114: revisión de documentación.
+- Entrada 115: revisión de documentación.
