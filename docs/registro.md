@@ -66,3 +66,4 @@
 - Entrada 72: revisión de documentación.
 - Entrada 73: revisión de documentación.
 - Entrada 74: revisión de documentación.
+- Entrada 75: revisión de documentación.
