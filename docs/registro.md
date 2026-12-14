@@ -21,3 +21,4 @@
 - Entrada 27: revisión de documentación.
 - Entrada 28: revisión de documentación.
 - Entrada 29: revisión de documentación.
+- Entrada 30: revisión de documentación.
