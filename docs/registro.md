@@ -28,3 +28,4 @@
 - Entrada 34: revisión de documentación.
 - Entrada 35: revisión de documentación.
 - Entrada 36: revisión de documentación.
+- Entrada 37: revisión de documentación.
