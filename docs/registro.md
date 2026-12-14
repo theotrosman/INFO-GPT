@@ -50,3 +50,4 @@
 - Entrada 56: revisión de documentación.
 - Entrada 57: revisión de documentación.
 - Entrada 58: revisión de documentación.
+- Entrada 59: revisión de documentación.
