@@ -4,3 +4,4 @@
 - Entrada 10: revisión de documentación.
 - Entrada 11: revisión de documentación.
 - Entrada 12: revisión de documentación.
+- Entrada 13: revisión de documentación.
