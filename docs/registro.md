@@ -39,3 +39,4 @@
 - Entrada 45: revisión de documentación.
 - Entrada 46: revisión de documentación.
 - Entrada 47: revisión de documentación.
+- Entrada 48: revisión de documentación.
