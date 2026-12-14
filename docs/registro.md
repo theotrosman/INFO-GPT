@@ -89,3 +89,4 @@
 - Entrada 95: revisión de documentación.
 - Entrada 96: revisión de documentación.
 - Entrada 97: revisión de documentación.
+- Entrada 98: revisión de documentación.
