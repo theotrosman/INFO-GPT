@@ -103,3 +103,4 @@
 - Entrada 109: revisión de documentación.
 - Entrada 110: revisión de documentación.
 - Entrada 111: revisión de documentación.
+- Entrada 112: revisión de documentación.
