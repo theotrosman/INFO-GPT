@@ -78,3 +78,4 @@
 - Entrada 84: revisión de documentación.
 - Entrada 85: revisión de documentación.
 - Entrada 86: revisión de documentación.
+- Entrada 87: revisión de documentación.
