@@ -1,1 +1,2 @@
 - Entrada 7: revisión de documentación.
+- Entrada 8: revisión de documentación.
