@@ -60,3 +60,4 @@
 - Entrada 66: revisión de documentación.
 - Entrada 67: revisión de documentación.
 - Entrada 68: revisión de documentación.
+- Entrada 69: revisión de documentación.
