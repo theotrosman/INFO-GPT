@@ -83,3 +83,4 @@
 - Entrada 89: revisión de documentación.
 - Entrada 90: revisión de documentación.
 - Entrada 91: revisión de documentación.
+- Entrada 92: revisión de documentación.
