@@ -13,3 +13,4 @@
 - Entrada 19: revisión de documentación.
 - Entrada 20: revisión de documentación.
 - Entrada 21: revisión de documentación.
+- Entrada 22: revisión de documentación.
