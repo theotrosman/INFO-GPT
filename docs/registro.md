@@ -26,3 +26,4 @@
 - Entrada 32: revisión de documentación.
 - Entrada 33: revisión de documentación.
 - Entrada 34: revisión de documentación.
+- Entrada 35: revisión de documentación.
