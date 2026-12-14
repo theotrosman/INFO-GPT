@@ -97,3 +97,4 @@
 - Entrada 103: revisión de documentación.
 - Entrada 104: revisión de documentación.
 - Entrada 105: revisión de documentación.
+- Entrada 106: revisión de documentación.
