@@ -1,0 +1,1 @@
+- Entrada 7: revisión de documentación.
