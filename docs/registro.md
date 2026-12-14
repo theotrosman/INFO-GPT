@@ -43,3 +43,4 @@
 - Entrada 49: revisión de documentación.
 - Entrada 50: revisión de documentación.
 - Entrada 51: revisión de documentación.
+- Entrada 52: revisión de documentación.
