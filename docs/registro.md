@@ -19,3 +19,4 @@
 - Entrada 25: revisión de documentación.
 - Entrada 26: revisión de documentación.
 - Entrada 27: revisión de documentación.
+- Entrada 28: revisión de documentación.
